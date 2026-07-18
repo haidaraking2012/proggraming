@@ -1,0 +1,23 @@
+import random
+print("welcome to rock, paper, scissors bot")
+print("select from below optons")
+t = ["rock", "paper", "scissors"]
+computer = t[random.randint(0,2)]
+player = input("rock,paper,scisseors?:")
+print("ur choice is",player)
+print("computer choice is",computer)
+if player == computer:
+    print("its a tie")
+elif (player == "rock" and computer == "scissors"):
+    print("player wins")
+elif (player == "rock" and computer == "paper" ):
+    print("computer wins")
+elif (player == "paper" and computer == "rock"):
+    print("player wins")
+elif (player == "paper" and computer == "scissors"):
+    print("computer wins")
+elif (player == "scissors" and computer == "paper"):
+    print("player wins")
+elif ( player == "scissors" and computer == "rock"):
+    print("computer wins")
+
